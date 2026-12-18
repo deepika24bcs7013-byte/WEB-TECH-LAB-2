@@ -1,1 +1,1 @@
-# WEB-TECH-LAB-2
+# WEB-TECH-LAB
